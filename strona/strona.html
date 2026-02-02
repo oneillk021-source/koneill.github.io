@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+echo "# koneill.github.io" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/oneillk021-source/koneill.github.io.git
+git push -u origin main
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moja Pierwsza Strona</title>
+    <link rel="stylesheet" href="strona.css">
+</head>
+<body>
+    <header>
+        <h1>Witaj na mojej stronie!</h1>
+        <nav>
+            <ul>
+                <li><a href="sekcja1.html">O Nas!</a></li>
+                
+                <li><a href="sekcja2.html">Pracownicy</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="sekcja1">
+            <h2>O mnie</h2>
+            <p>To jest przykładowa treść pierwszej sekcji. Edytuj ją pod siebie.</p>
+        </section>
+        <section id="sekcja2">
+            <h2>Kontakt</h2>
+            <p>napisz@example.com</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 My site. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+</body>
+</html>
